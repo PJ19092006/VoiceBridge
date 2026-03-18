@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:2:1-60:12
-INJECTED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:2:1-60:12
-INJECTED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:2:1-60:12
-INJECTED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:2:1-60:12
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:2:1-49:12
+INJECTED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:2:1-49:12
+INJECTED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:2:1-49:12
+INJECTED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:2:1-49:12
 MERGED from [androidx.databinding:viewbinding:8.3.2] C:\Users\DELL\.gradle\caches\transforms-4\ff837a8d930c3bb39632e092b9561389\transformed\jetified-viewbinding-8.3.2\AndroidManifest.xml:2:1-7:12
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\DELL\.gradle\caches\transforms-4\c23862281997c815c88ae3238f97a9ce\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\DELL\.gradle\caches\transforms-4\afc744060971d01468ba53146d0dc1b8\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
@@ -55,32 +55,32 @@ MERGED from [androidx.print:print:1.0.0] C:\Users\DELL\.gradle\caches\transforms
 	xmlns:android
 		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:2:11-69
 uses-permission#android.permission.RECORD_AUDIO
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:5:5-71
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:4:5-71
 	android:name
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:5:22-68
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:4:22-68
 uses-permission#android.permission.FOREGROUND_SERVICE
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:8:5-77
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:5:5-77
 	android:name
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:8:22-74
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:5:22-74
 uses-permission#android.permission.FOREGROUND_SERVICE_MICROPHONE
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:9:5-88
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:6:5-88
 	android:name
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:9:22-85
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:6:22-85
 uses-permission#android.permission.VIBRATE
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:12:5-66
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:7:5-66
 	android:name
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:12:22-63
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:7:22-63
 uses-permission#android.permission.INTERNET
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:15:5-67
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:8:5-67
 	android:name
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:15:22-64
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:8:22-64
 uses-permission#android.permission.BIND_ACCESSIBILITY_SERVICE
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:18:5-85
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:9:5-85
 	android:name
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:18:22-82
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:9:22-82
 application
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:20:5-58:19
-INJECTED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:20:5-58:19
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:11:5-47:19
+INJECTED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:11:5-47:19
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\DELL\.gradle\caches\transforms-4\c23862281997c815c88ae3238f97a9ce\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.12.0] C:\Users\DELL\.gradle\caches\transforms-4\c23862281997c815c88ae3238f97a9ce\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\DELL\.gradle\caches\transforms-4\afc744060971d01468ba53146d0dc1b8\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
@@ -102,63 +102,65 @@ MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\DE
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.13.1] C:\Users\DELL\.gradle\caches\transforms-4\d9e357c044c6c18e8dbdb9e8c6746e31\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:23:9-35
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:15:9-35
 	android:label
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:22:9-41
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:14:9-41
+	android:icon
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:13:9-45
 	android:allowBackup
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:21:9-35
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:12:9-35
 	android:theme
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:24:9-49
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:16:9-49
 activity#com.voicebridge.MainActivity
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:27:9-34:20
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:18:9-25:20
 	android:exported
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:29:13-36
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:20:13-36
 	android:name
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:28:13-41
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:19:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:30:13-33:29
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:21:13-24:29
 action#android.intent.action.MAIN
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:31:17-69
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:22:17-69
 	android:name
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:31:25-66
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:22:25-66
 category#android.intent.category.LAUNCHER
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:32:17-77
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:23:17-77
 	android:name
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:32:27-74
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:23:27-74
 service#com.voicebridge.service.VoiceCommandService
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:37:9-41:58
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:27:9-31:58
 	android:enabled
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:39:13-35
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:29:13-35
 	android:exported
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:40:13-37
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:30:13-37
 	android:foregroundServiceType
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:41:13-55
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:31:13-55
 	android:name
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:38:13-56
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:28:13-56
 service#com.voicebridge.service.WhatsAppAccessibilityService
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:44:9-56:19
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:33:9-45:19
 	android:enabled
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:46:13-35
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:35:13-35
 	android:label
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:48:13-64
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:37:13-64
 	android:exported
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:47:13-36
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:36:13-36
 	android:permission
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:49:13-79
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:38:13-79
 	android:name
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:45:13-65
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:34:13-65
 intent-filter#action:name:android.accessibilityservice.AccessibilityService
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:50:13-52:29
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:39:13-41:29
 action#android.accessibilityservice.AccessibilityService
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:51:17-92
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:40:17-92
 	android:name
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:51:25-89
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:40:25-89
 meta-data#android.accessibilityservice
-ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:53:13-55:72
+ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:42:13-44:72
 	android:resource
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:55:17-69
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:44:17-69
 	android:name
-		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:54:17-60
+		ADDED from D:\VoiceBridge\app\src\main\AndroidManifest.xml:43:17-60
 uses-sdk
 INJECTED from D:\VoiceBridge\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from D:\VoiceBridge\app\src\main\AndroidManifest.xml

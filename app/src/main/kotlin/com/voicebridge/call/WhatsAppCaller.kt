@@ -19,7 +19,7 @@ object WhatsAppCaller {
      * The predefined emergency contact phone number in international format.
      * Change this value to the trusted contact's actual number.
      */
-    const val EMERGENCY_CONTACT_NUMBER = "+1234567890" // TODO: Replace with the real contact number
+    const val EMERGENCY_CONTACT_NUMBER = "+1" // TODO: Replace with the real contact number
 
     /**
      * Flag used to signal the Accessibility Service that a call has been
